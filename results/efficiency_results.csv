@@ -1,0 +1,51 @@
+query_id,group,query,length_1,length_2,total_length,results,standard_comparisons,skip_ordinary,skip_jumps,skip_failed_checks,skip_total,comparisons_saved,standard_us,skip_us,skip_to_standard_time,time_verdict,original_standard_us,original_skip_us
+1,fixed,medical AND image,145,567,712,127,584,584,0,19,603,-19,33.964,45.141,1.324,skip slower,55.425,166.995
+2,fixed,deep AND learning,281,774,1055,244,811,811,0,23,834,-23,51.869,67.364,1.292,skip slower,82.523,228.794
+3,fixed,robot AND vision,277,240,517,50,466,466,0,24,490,-24,26.115,35.891,1.374,skip slower,43.651,145.777
+4,fixed,medical AND underwater,145,8,153,0,145,87,5,12,104,41,6.997,6.846,0.973,no clear difference,11.952,29.031
+5,fixed,underwater AND ECG,8,3,11,0,8,7,1,3,11,-3,0.465,0.713,1.544,skip slower,0.751,2.924
+6,long + long,first AND available,306,306,612,72,539,539,0,25,564,-25,33.942,44.983,1.325,skip slower,54.628,171.727
+7,long + long,efficient AND code,487,309,796,109,687,687,0,28,715,-28,43.913,58.262,1.328,skip slower,70.767,214.118
+8,long + long,using AND computational,755,387,1142,197,942,942,0,26,968,-26,60.783,80.155,1.323,skip slower,97.018,283.479
+9,long + long,generation AND real,454,469,923,148,774,774,0,31,805,-31,50.442,65.883,1.304,skip slower,79.837,239.701
+10,long + long,integrates AND achieves,390,662,1052,191,859,859,0,33,892,-33,55.530,73.273,1.320,skip slower,87.874,258.523
+11,long + long,time AND github,392,306,698,71,626,626,0,31,657,-31,39.280,53.765,1.361,skip slower,62.439,203.118
+12,long + long,structure AND specific,304,344,648,79,566,566,0,26,592,-26,35.665,47.560,1.334,skip slower,57.566,180.057
+13,long + long,based AND between,802,364,1166,211,950,950,0,33,983,-33,61.407,82.030,1.324,skip slower,96.970,286.765
+14,long + long,tasks AND existing,579,461,1040,185,854,854,0,26,880,-26,55.766,72.257,1.290,skip slower,88.459,258.992
+15,long + long,leveraging AND data,333,577,910,150,758,758,0,26,784,-26,48.727,64.820,1.317,skip slower,77.133,230.307
+16,medium + medium,face AND essential,109,123,232,8,223,223,0,21,244,-21,11.509,16.130,1.405,skip slower,19.192,70.252
+17,medium + medium,precise AND highlight,168,166,334,17,316,316,0,23,339,-23,16.182,22.570,1.387,skip slower,27.644,99.061
+18,medium + medium,test AND selection,160,154,314,15,298,298,0,25,323,-25,15.293,21.408,1.400,skip slower,25.954,93.651
+19,medium + medium,guided AND conventional,200,100,300,15,283,283,0,18,301,-18,14.378,20.324,1.420,skip slower,24.571,87.378
+20,medium + medium,typically AND human,107,187,294,13,280,280,0,23,303,-23,14.155,20.292,1.419,skip slower,23.887,87.884
+21,medium + medium,control AND operator,252,170,422,40,379,379,0,21,400,-21,19.353,26.980,1.400,skip slower,33.765,114.873
+22,medium + medium,context AND under,140,261,401,16,385,385,0,24,409,-24,21.251,29.756,1.381,skip slower,35.149,123.291
+23,medium + medium,number AND remains,101,286,387,18,351,351,0,23,374,-23,19.356,27.013,1.400,skip slower,32.137,112.034
+24,medium + medium,when AND incorporating,207,198,405,29,375,375,0,23,398,-23,19.444,26.782,1.382,skip slower,33.503,116.010
+25,medium + medium,pose AND unified,139,124,263,10,251,251,0,19,270,-19,12.628,17.958,1.420,skip slower,21.798,77.834
+26,short + short,proximal AND would,13,17,30,0,29,29,0,8,37,-8,1.499,2.308,1.548,skip slower,2.582,10.095
+27,short + short,persistent AND budget,22,14,36,0,35,32,1,9,42,-7,1.741,2.582,1.500,skip slower,3.064,11.450
+28,short + short,plane AND evidence,20,19,39,0,38,35,1,8,44,-6,1.880,2.730,1.452,skip slower,3.293,12.186
+29,short + short,cnns AND protocols,29,24,53,0,51,51,0,10,61,-10,2.550,3.841,1.504,skip slower,4.423,17.305
+30,short + short,regarding AND paving,16,22,38,1,36,36,0,8,44,-8,1.850,2.794,1.520,skip slower,3.211,12.109
+31,short + short,check AND worldwide,11,15,26,0,24,20,2,6,28,-4,1.236,1.692,1.368,skip slower,2.102,7.454
+32,short + short,nuanced AND shortcomings,10,10,20,0,19,19,0,6,25,-6,1.006,1.539,1.521,skip slower,1.697,6.736
+33,short + short,highest AND grasping,25,28,53,0,51,47,1,9,57,-6,2.649,3.674,1.385,skip slower,4.409,16.316
+34,short + short,carrying AND interpolation,18,20,38,0,35,35,0,8,43,-8,1.779,2.667,1.499,skip slower,3.061,12.033
+35,short + short,act AND manifold,23,11,34,0,33,27,2,7,36,-3,1.707,2.246,1.280,skip slower,2.890,9.794
+36,uneven,adequately AND datasets,10,621,631,6,438,203,10,15,228,210,23.150,16.495,0.714,skip faster,38.482,66.005
+37,uneven,robust AND fall,380,23,403,6,371,279,5,21,305,66,19.971,22.347,1.122,skip slower,33.030,91.398
+38,uneven,black AND https,26,318,344,5,317,252,4,21,277,40,16.918,20.367,1.196,skip slower,27.850,82.557
+39,uneven,world AND altering,353,12,365,3,321,161,9,13,183,138,16.970,13.040,0.767,skip faster,28.914,53.566
+40,uneven,drift AND through,18,392,410,3,406,260,8,20,288,118,21.273,20.867,0.978,no clear difference,35.988,86.477
+41,uneven,performance AND intersection,827,17,844,4,739,407,12,22,441,298,40.030,33.251,0.831,skip faster,68.502,135.024
+42,uneven,convex AND more,17,318,335,3,314,233,5,19,257,57,16.462,18.542,1.120,skip slower,27.360,76.173
+43,uneven,large AND granularity,360,12,372,4,240,153,5,11,169,71,12.834,12.068,0.944,no clear difference,21.335,49.710
+44,uneven,aspects AND network,24,395,419,7,401,289,6,18,313,88,21.481,23.001,1.068,no clear difference,35.551,93.903
+45,uneven,applications AND slam,347,17,364,2,354,232,7,20,259,95,18.716,18.849,1.005,no clear difference,31.417,77.141
+46,uneven,stream AND system,26,348,374,11,360,274,5,20,299,61,19.241,21.481,1.107,skip slower,31.893,88.652
+47,uneven,dynamic AND quadruped,315,15,330,8,305,192,7,18,217,88,16.511,15.947,0.966,no clear difference,27.161,63.275
+48,uneven,grid AND complex,19,335,354,5,344,225,7,22,254,90,18.752,18.194,0.977,no clear difference,30.241,74.689
+49,uneven,significant AND fold,486,19,505,9,495,281,10,20,311,184,26.696,22.800,0.854,skip faster,45.020,92.113
+50,uneven,semi AND experiments,26,525,551,4,511,318,9,22,349,162,27.716,25.561,0.922,skip faster,45.425,103.914

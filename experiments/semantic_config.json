@@ -1,0 +1,20 @@
+{
+  "note": "Saved on 2026-12-27, before the model was downloaded and before any semantic result was seen. Do not change after the results are known.",
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "k": 10,
+  "queries": {
+    "1": "methods for segmenting tumors or lesions in medical images",
+    "2": "detecting, measuring or reducing hallucinations in language models",
+    "3": "protecting privacy in federated learning",
+    "4": "teaching robots to manipulate objects from demonstrations",
+    "5": "using retrieved text to improve the answers of language models"
+  },
+  "rules": {
+    "semantic_order": "cosine similarity, highest first; equal scores by document ID",
+    "boolean_and_phrase_order": "document ID, lowest first (these modes are not ranked, so this order is arbitrary)",
+    "precision_at_10": "relevant papers in the first 10 / 10, even if fewer than 10 were retrieved",
+    "pooled_recall_at_10": "relevant papers in the first 10 / relevant papers in the expanded judged pool",
+    "f1_at_10": "2 x relevant papers in the first 10 / (10 + relevant papers in the expanded judged pool)"
+  }
+}

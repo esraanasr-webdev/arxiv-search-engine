@@ -1,0 +1,48 @@
+need_id,phrase,doc_id,title,relevant
+1,lesion segmentation,17,HCMA-UNet: A Hybrid CNN-Mamba UNet with Axial Self-Attention for Efficient Breast Cancer Segmentation,1
+1,lesion segmentation,1098,autoPET IV challenge: Incorporating organ supervision and human guidance for lesion segmentation in PET/CT,1
+1,lesion segmentation,1216,MSRepaint: Multiple Sclerosis Repaint with Conditional Denoising Diffusion Implicit Model for Bidirectional Lesion Filling and Synthesis,1
+1,lesion segmentation,1487,Causal Attribution of Model Performance Gaps in Medical Imaging Under Distribution Shifts,1
+2,hallucination detection,310,HalCECE: A Framework for Explainable Hallucination Detection through Conceptual Counterfactuals in Image Captioning,1
+3,federated learning,153,Physics-Inspired Distributed Radio Map Estimation,0
+3,federated learning,163,PM-MOE: Mixture of Experts on Private Model Parameters for Personalized Federated Learning,0
+3,federated learning,269,FLStore: Efficient Federated Learning Storage for non-training workloads,0
+3,federated learning,289,Conditioning on Local Statistics for Scalable Heterogeneous Federated Learning,0
+3,federated learning,302,Asynchronous Personalized Federated Learning through Global Memorization,0
+3,federated learning,352,Patient-Level Anatomy Meets Scanning-Level Physics: Personalized Federated Low-Dose CT Denoising Empowered by Large Language Model,0
+3,federated learning,376,FedPaI: Achieving Extreme Sparsity in Federated Learning via Pruning at Initialization,0
+3,federated learning,424,Bayesian Network Structural Consensus via Greedy Min-Cut Analysis,0
+3,federated learning,523,FedEMA: Federated Exponential Moving Averaging with Negative Entropy Regularizer in Autonomous Driving,0
+3,federated learning,669,Addressing the Collaboration Dilemma in Low-Data Federated Learning via Transient Sparsity,0
+3,federated learning,744,Gradient Inversion Attacks on Parameter-Efficient Fine-Tuning,1
+3,federated learning,882,Towards Heterogeneity-Aware and Energy-Efficient Topology Optimization for Decentralized Federated Learning in Edge Environment,0
+3,federated learning,884,Privacy-Preserving Driver Drowsiness Detection with Spatial Self-Attention and Federated Learning,1
+3,federated learning,1030,Preserving Vector Space Properties in Dimensionality Reduction: A Relationship Preserving Loss Framework,0
+3,federated learning,1062,FediLoRA: Practical Federated Fine-Tuning of Foundation Models Under Missing-Modality Constraints,0
+3,federated learning,1244,Federated Dialogue-Semantic Diffusion for Emotion Recognition under Incomplete Modalities,0
+3,federated learning,1279,FedMGP: Personalized Federated Learning with Multi-Group Text-Visual Prompts,0
+3,federated learning,1313,Reviving Stale Updates: Data-Free Knowledge Distillation for Asynchronous Federated Learning,0
+4,imitation learning,96,"Humanoid Locomotion and Manipulation: Current Progress and Challenges in Control, Planning, and Learning",0
+4,imitation learning,167,Efficient Online Reinforcement Learning for Diffusion Policy,0
+4,imitation learning,216,End-to-End Imitation Learning for Optimal Asteroid Proximity Operations,0
+4,imitation learning,229,Provable Ordering and Continuity in Vision-Language Pretraining for Generalizable Embodied Agents,1
+4,imitation learning,573,DeCo: Task Decomposition and Skill Composition for Zero-Shot Generalization in Long-Horizon 3D Manipulation,1
+4,imitation learning,698,HoMeR: Learning In-the-Wild Mobile Manipulation via Hybrid Imitation and Whole-Body Control,1
+4,imitation learning,709,WoMAP: World Models For Embodied Open-Vocabulary Object Localization,0
+4,imitation learning,819,Walk Like Dogs: Learning Steerable Imitation Controllers for Legged Robots from Unlabeled Motion Data,0
+4,imitation learning,847,SonoGym: High Performance Simulation for Challenging Surgical Tasks with Robotic Ultrasound,0
+4,imitation learning,937,HannesImitation: Grasping with the Hannes Prosthetic Hand via Imitation Learning,1
+4,imitation learning,949,On-Device Diffusion Transformer Policy for Efficient Robot Manipulation,1
+4,imitation learning,960,COLLAGE: Adaptive Fusion-based Retrieval for Augmented Policy Learning,1
+4,imitation learning,972,Physically-based Lighting Generation for Robotic Manipulation,1
+4,imitation learning,1080,Data Retrieval with Importance Weights for Few-Shot Imitation Learning,1
+4,imitation learning,1088,ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training,1
+4,imitation learning,1137,VLA-RFT: Vision-Language-Action Reinforcement Fine-tuning with Verified Rewards in World Simulators,0
+4,imitation learning,1196,State Transition Attention for Temporally-Aware Policy Learning in Robotic Manipulation,1
+4,imitation learning,1199,RTFF: Random-to-Target Fabric Flattening Policy using Dual-Arm Manipulator,1
+4,imitation learning,1203,"Prometheus: Universal, Open-Source Mocap-Based Teleoperation System with Force Feedback for Dataset Collection in Robot Learning",0
+4,imitation learning,1299,Improving Robustness to Out-of-Distribution States in Imitation Learning via Deep Koopman-Boosted Diffusion Policy,1
+4,imitation learning,1324,GauDP: Reinventing Multi-Agent Collaboration through Gaussian-Image Synergy in Diffusion Policies,1
+4,imitation learning,1327,Deployable Vision-driven UAV River Navigation via Human-in-the-loop Preference Alignment,0
+5,retrieval augmented generation,381,Agentic Multimodal AI for Hyperpersonalized B2B and B2C Advertising in Competitive Markets: An AI-Driven Competitive Advertising Framework,0
+5,retrieval augmented generation,503,AVA: Towards Agentic Video Analytics with Vision Language Models,1

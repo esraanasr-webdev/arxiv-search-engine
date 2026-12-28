@@ -1,0 +1,119 @@
+need_id,method,query,rank,doc_id,cosine
+1,boolean,medical AND segmentation AND (tumor OR lesion),1,98,
+1,boolean,medical AND segmentation AND (tumor OR lesion),2,105,
+1,boolean,medical AND segmentation AND (tumor OR lesion),3,117,
+1,boolean,medical AND segmentation AND (tumor OR lesion),4,205,
+1,boolean,medical AND segmentation AND (tumor OR lesion),5,236,
+1,boolean,medical AND segmentation AND (tumor OR lesion),6,237,
+1,boolean,medical AND segmentation AND (tumor OR lesion),7,248,
+1,boolean,medical AND segmentation AND (tumor OR lesion),8,349,
+1,boolean,medical AND segmentation AND (tumor OR lesion),9,472,
+1,boolean,medical AND segmentation AND (tumor OR lesion),10,490,
+1,phrase,lesion segmentation,1,17,
+1,phrase,lesion segmentation,2,1098,
+1,phrase,lesion segmentation,3,1216,
+1,phrase,lesion segmentation,4,1487,
+1,semantic,methods for segmenting tumors or lesions in medical images,1,837,0.593754
+1,semantic,methods for segmenting tumors or lesions in medical images,2,236,0.583912
+1,semantic,methods for segmenting tumors or lesions in medical images,3,1345,0.566100
+1,semantic,methods for segmenting tumors or lesions in medical images,4,1141,0.564683
+1,semantic,methods for segmenting tumors or lesions in medical images,5,349,0.544726
+1,semantic,methods for segmenting tumors or lesions in medical images,6,181,0.535594
+1,semantic,methods for segmenting tumors or lesions in medical images,7,1168,0.529661
+1,semantic,methods for segmenting tumors or lesions in medical images,8,539,0.523029
+1,semantic,methods for segmenting tumors or lesions in medical images,9,205,0.520158
+1,semantic,methods for segmenting tumors or lesions in medical images,10,955,0.519659
+2,boolean,hallucination AND (detection OR mitigate),1,26,
+2,boolean,hallucination AND (detection OR mitigate),2,254,
+2,boolean,hallucination AND (detection OR mitigate),3,310,
+2,boolean,hallucination AND (detection OR mitigate),4,368,
+2,boolean,hallucination AND (detection OR mitigate),5,614,
+2,boolean,hallucination AND (detection OR mitigate),6,1282,
+2,phrase,hallucination detection,1,310,
+2,semantic,"detecting, measuring or reducing hallucinations in language models",1,310,0.628959
+2,semantic,"detecting, measuring or reducing hallucinations in language models",2,254,0.568994
+2,semantic,"detecting, measuring or reducing hallucinations in language models",3,40,0.562508
+2,semantic,"detecting, measuring or reducing hallucinations in language models",4,282,0.535511
+2,semantic,"detecting, measuring or reducing hallucinations in language models",5,1303,0.447479
+2,semantic,"detecting, measuring or reducing hallucinations in language models",6,1131,0.445696
+2,semantic,"detecting, measuring or reducing hallucinations in language models",7,354,0.433703
+2,semantic,"detecting, measuring or reducing hallucinations in language models",8,231,0.417100
+2,semantic,"detecting, measuring or reducing hallucinations in language models",9,1144,0.400741
+2,semantic,"detecting, measuring or reducing hallucinations in language models",10,128,0.383914
+3,boolean,federated AND privacy,1,153,
+3,boolean,federated AND privacy,2,163,
+3,boolean,federated AND privacy,3,269,
+3,boolean,federated AND privacy,4,289,
+3,boolean,federated AND privacy,5,302,
+3,boolean,federated AND privacy,6,352,
+3,boolean,federated AND privacy,7,504,
+3,boolean,federated AND privacy,8,523,
+3,boolean,federated AND privacy,9,538,
+3,boolean,federated AND privacy,10,669,
+3,phrase,federated learning,1,153,
+3,phrase,federated learning,2,163,
+3,phrase,federated learning,3,269,
+3,phrase,federated learning,4,289,
+3,phrase,federated learning,5,302,
+3,phrase,federated learning,6,352,
+3,phrase,federated learning,7,376,
+3,phrase,federated learning,8,424,
+3,phrase,federated learning,9,523,
+3,phrase,federated learning,10,669,
+3,semantic,protecting privacy in federated learning,1,163,0.636092
+3,semantic,protecting privacy in federated learning,2,289,0.614542
+3,semantic,protecting privacy in federated learning,3,302,0.597022
+3,semantic,protecting privacy in federated learning,4,669,0.588211
+3,semantic,protecting privacy in federated learning,5,882,0.559323
+3,semantic,protecting privacy in federated learning,6,744,0.552513
+3,semantic,protecting privacy in federated learning,7,269,0.538149
+3,semantic,protecting privacy in federated learning,8,404,0.526592
+3,semantic,protecting privacy in federated learning,9,1062,0.489122
+3,semantic,protecting privacy in federated learning,10,884,0.468001
+4,boolean,imitation AND manipulation,1,96,
+4,boolean,imitation AND manipulation,2,213,
+4,boolean,imitation AND manipulation,3,229,
+4,boolean,imitation AND manipulation,4,573,
+4,boolean,imitation AND manipulation,5,698,
+4,boolean,imitation AND manipulation,6,839,
+4,boolean,imitation AND manipulation,7,937,
+4,boolean,imitation AND manipulation,8,949,
+4,boolean,imitation AND manipulation,9,972,
+4,boolean,imitation AND manipulation,10,1088,
+4,phrase,imitation learning,1,96,
+4,phrase,imitation learning,2,167,
+4,phrase,imitation learning,3,216,
+4,phrase,imitation learning,4,229,
+4,phrase,imitation learning,5,573,
+4,phrase,imitation learning,6,698,
+4,phrase,imitation learning,7,709,
+4,phrase,imitation learning,8,819,
+4,phrase,imitation learning,9,847,
+4,phrase,imitation learning,10,937,
+4,semantic,teaching robots to manipulate objects from demonstrations,1,839,0.641044
+4,semantic,teaching robots to manipulate objects from demonstrations,2,957,0.629377
+4,semantic,teaching robots to manipulate objects from demonstrations,3,980,0.620385
+4,semantic,teaching robots to manipulate objects from demonstrations,4,1163,0.578072
+4,semantic,teaching robots to manipulate objects from demonstrations,5,1455,0.572244
+4,semantic,teaching robots to manipulate objects from demonstrations,6,1196,0.569587
+4,semantic,teaching robots to manipulate objects from demonstrations,7,590,0.567159
+4,semantic,teaching robots to manipulate objects from demonstrations,8,709,0.566513
+4,semantic,teaching robots to manipulate objects from demonstrations,9,718,0.558456
+4,semantic,teaching robots to manipulate objects from demonstrations,10,1444,0.551186
+5,boolean,retrieval AND augmented AND generation,1,23,
+5,boolean,retrieval AND augmented AND generation,2,381,
+5,boolean,retrieval AND augmented AND generation,3,503,
+5,boolean,retrieval AND augmented AND generation,4,1270,
+5,boolean,retrieval AND augmented AND generation,5,1484,
+5,phrase,retrieval augmented generation,1,381,
+5,phrase,retrieval augmented generation,2,503,
+5,semantic,using retrieved text to improve the answers of language models,1,621,0.509534
+5,semantic,using retrieved text to improve the answers of language models,2,128,0.489718
+5,semantic,using retrieved text to improve the answers of language models,3,304,0.478382
+5,semantic,using retrieved text to improve the answers of language models,4,56,0.478156
+5,semantic,using retrieved text to improve the answers of language models,5,1287,0.457023
+5,semantic,using retrieved text to improve the answers of language models,6,930,0.454742
+5,semantic,using retrieved text to improve the answers of language models,7,941,0.449499
+5,semantic,using retrieved text to improve the answers of language models,8,1127,0.443595
+5,semantic,using retrieved text to improve the answers of language models,9,1398,0.442473
+5,semantic,using retrieved text to improve the answers of language models,10,1037,0.439410

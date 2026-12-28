@@ -1,0 +1,23 @@
+method,comparison,kind,p1_id,p2_id,action
+standard,1,ordinary,2,10,advance P1
+standard,2,ordinary,4,10,advance P1
+standard,3,ordinary,6,10,advance P1
+standard,4,ordinary,8,10,advance P1
+standard,5,ordinary,10,10,output and advance both
+standard,6,ordinary,12,14,advance P1
+standard,7,ordinary,14,14,output and advance both
+standard,8,ordinary,16,26,advance P1
+standard,9,ordinary,18,26,advance P1
+standard,10,ordinary,20,26,advance P1
+standard,11,ordinary,22,26,advance P1
+standard,12,ordinary,24,26,advance P1
+standard,13,ordinary,26,26,output and advance both
+skip,1,ordinary,2,10,P1 is smaller
+skip,2,skip check,10,10,P1 jumps
+skip,3,ordinary,10,10,output and advance both
+skip,4,ordinary,12,14,P1 is smaller
+skip,5,ordinary,14,14,output and advance both
+skip,6,ordinary,16,26,P1 is smaller
+skip,7,ordinary,18,26,P1 is smaller
+skip,8,skip check,26,26,P1 jumps
+skip,9,ordinary,26,26,output and advance both

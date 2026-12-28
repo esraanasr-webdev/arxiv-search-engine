@@ -1,0 +1,5 @@
+# Optional: only needed for Semantic mode and its experiment.
+# Install after requirements.txt. Uses the CPU version of PyTorch.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0+cpu
+sentence-transformers==6.3.0

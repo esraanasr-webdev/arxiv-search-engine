@@ -1,0 +1,43 @@
+[
+  {
+    "need_id": 1,
+    "need": "Tumor or lesion segmentation",
+    "relevance_rule": "Relevant if the title or abstract presents or evaluates a method that outlines (segments) tumors or lesions in medical images.",
+    "boolean": "medical AND segmentation AND (tumor OR lesion)",
+    "phrase": "lesion segmentation",
+    "change_note": "Changed on 2026-12-26, before any paper for this need was labeled. The first phrase query, 'medical image segmentation', made the two queries retrieve 43 papers, above the limit of 25. Only the number of papers was considered, not their relevance. The Boolean query and relevance rule did not change.",
+    "broader": "(segmentation OR delineation) AND (medical OR tumor OR lesion OR cancer OR polyp OR organ)"
+  },
+  {
+    "need_id": 2,
+    "need": "Hallucinations in language models",
+    "relevance_rule": "Relevant if the title or abstract detects, measures or reduces hallucinations in language models, including models that also use images.",
+    "boolean": "hallucination AND (detection OR mitigate)",
+    "phrase": "hallucination detection",
+    "broader": "hallucination OR factual OR factuality OR faithfulness"
+  },
+  {
+    "need_id": 3,
+    "need": "Privacy in federated learning",
+    "relevance_rule": "Relevant if the title or abstract studies or improves privacy in federated learning, beyond a passing mention.",
+    "boolean": "federated AND privacy",
+    "phrase": "federated learning",
+    "broader": "federated OR (privacy AND (distributed OR decentralized OR collaborative))"
+  },
+  {
+    "need_id": 4,
+    "need": "Robots learning manipulation from demonstrations",
+    "relevance_rule": "Relevant if the title or abstract teaches robots to manipulate objects by learning from demonstrations.",
+    "boolean": "imitation AND manipulation",
+    "phrase": "imitation learning",
+    "broader": "(robot OR manipulation) AND (imitation OR teleoperation OR expert OR cloning)"
+  },
+  {
+    "need_id": 5,
+    "need": "Retrieval-augmented generation",
+    "relevance_rule": "Relevant if the title or abstract uses or studies retrieved text to improve the answers a model generates.",
+    "boolean": "retrieval AND augmented AND generation",
+    "phrase": "retrieval augmented generation",
+    "broader": "RAG OR (retrieval AND (generation OR answering OR language OR knowledge))"
+  }
+]

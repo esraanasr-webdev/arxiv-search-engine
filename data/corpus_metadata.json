@@ -1,0 +1,1247 @@
+{
+  "source": "arXiv API",
+  "api_manual": "https://info.arxiv.org/help/api/user-manual.html",
+  "submission_date_range_gmt": [
+    "2025-01-01",
+    "2025-12-31"
+  ],
+  "first_request_utc": "2026-12-25T17:52:05+00:00",
+  "last_request_utc": "2026-12-25T18:03:17+00:00",
+  "sampling": {
+    "category_order": [
+      "cs.LG",
+      "cs.CV",
+      "cs.RO",
+      "eess.IV"
+    ],
+    "month_order": [
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12"
+    ],
+    "within_batch": "submittedDate ascending; first valid papers accepted",
+    "target_per_batch": 31,
+    "category_rule": "primary category must equal the batch category",
+    "deduplication": "base arXiv ID, version suffix removed",
+    "shortfall_rule": "recorded, not filled from other batches",
+    "doc_id_order": "published time, then arXiv ID; assigned after cleaning",
+    "known_limitation": "papers come from the start of each month"
+  },
+  "version_note": "The date filter uses the original submission date (published). The saved title and abstract come from the version returned by arXiv at retrieval time (arxiv_version_id), which may be a later revision than the original submission.",
+  "target_documents": 1488,
+  "final_documents": 1488,
+  "total_shortfall": 0,
+  "shortfalls": [],
+  "corpus_sha256": "2a980ea255e5da6d16d05c167ace92c6fb25da2eaf47e9fa09f4cbf58159a194",
+  "batches": [
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202501010000 TO 202501312359]",
+      "category": "cs.LG",
+      "month": "2025-01",
+      "api_total": 3001,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 57,
+      "missing_id": 0,
+      "other_primary": 26,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-01_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202501010000+TO+202501312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:00:19+00:00",
+          "sha256": "3788ebfd8e632e7c0360a51621b93bd42c395dd9491af5915e503aaded29da7e"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202502010000 TO 202502282359]",
+      "category": "cs.LG",
+      "month": "2025-02",
+      "api_total": 4338,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 42,
+      "missing_id": 0,
+      "other_primary": 11,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-02_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202502010000+TO+202502282359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:00:24+00:00",
+          "sha256": "8439bfdc95135e8f391603d7382f79d10eb85a16d5eeb8c61d1c6da51f3870bf"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202503010000 TO 202503312359]",
+      "category": "cs.LG",
+      "month": "2025-03",
+      "api_total": 3682,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 52,
+      "missing_id": 0,
+      "other_primary": 21,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-03_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202503010000+TO+202503312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:00:29+00:00",
+          "sha256": "7ce17ad46880b25ce61992d222cde3260c36990d80d94d48ebc9562787f98294"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202504010000 TO 202504302359]",
+      "category": "cs.LG",
+      "month": "2025-04",
+      "api_total": 3018,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 55,
+      "missing_id": 0,
+      "other_primary": 24,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-04_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202504010000+TO+202504302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:00:32+00:00",
+          "sha256": "f3db5000ef539e0150023cc73bcd35ed3ec39fc17a1eef712067a1d8a819536a"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202505010000 TO 202505312359]",
+      "category": "cs.LG",
+      "month": "2025-05",
+      "api_total": 5057,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 46,
+      "missing_id": 0,
+      "other_primary": 15,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-05_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202505010000+TO+202505312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:00:37+00:00",
+          "sha256": "3fac67819890f87bf883b6bf230c0eacfb3004ff8597f268e76577e4445d2561"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202506010000 TO 202506302359]",
+      "category": "cs.LG",
+      "month": "2025-06",
+      "api_total": 4008,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 56,
+      "missing_id": 0,
+      "other_primary": 25,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-06_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202506010000+TO+202506302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:00:43+00:00",
+          "sha256": "b81e7c8e383c54750621f27a0e8419e4e04a8aa99e05c6539837ddc54df245bb"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202507010000 TO 202507312359]",
+      "category": "cs.LG",
+      "month": "2025-07",
+      "api_total": 3415,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 56,
+      "missing_id": 0,
+      "other_primary": 25,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-07_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202507010000+TO+202507312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:00:46+00:00",
+          "sha256": "eaadef70ad651809869916b2d178789f998b7cdb3c43467e7c386fda422c9d32"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202508010000 TO 202508312359]",
+      "category": "cs.LG",
+      "month": "2025-08",
+      "api_total": 3347,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 51,
+      "missing_id": 0,
+      "other_primary": 20,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-08_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202508010000+TO+202508312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:00:50+00:00",
+          "sha256": "df90c5ef597ce1e8422610fc103cc3f56dbe23fcedcb4ff885556594599271dc"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202509010000 TO 202509302359]",
+      "category": "cs.LG",
+      "month": "2025-09",
+      "api_total": 4204,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 51,
+      "missing_id": 0,
+      "other_primary": 20,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-09_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202509010000+TO+202509302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:00:54+00:00",
+          "sha256": "94964d90b125a8486d3b87ce87615c989b9ac0666e85db35d2fabe823d859464"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202510010000 TO 202510312359]",
+      "category": "cs.LG",
+      "month": "2025-10",
+      "api_total": 4879,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 48,
+      "missing_id": 0,
+      "other_primary": 17,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-10_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202510010000+TO+202510312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:00:58+00:00",
+          "sha256": "c1a7ddbcff93ce738492d2b0d8969958f7737d46d2d3194b970e2394ff0c922f"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202511010000 TO 202511302359]",
+      "category": "cs.LG",
+      "month": "2025-11",
+      "api_total": 3807,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 54,
+      "missing_id": 0,
+      "other_primary": 23,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-11_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202511010000+TO+202511302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:01+00:00",
+          "sha256": "24bd27caea250f9946b0efb8ca335c94c2a1333d1be897073b95b56b19ecd7f5"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.LG AND submittedDate:[202512010000 TO 202512312359]",
+      "category": "cs.LG",
+      "month": "2025-12",
+      "api_total": 3277,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 58,
+      "missing_id": 0,
+      "other_primary": 27,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.LG/2025-12_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202512010000+TO+202512312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:05+00:00",
+          "sha256": "f7b0e086ef71ece9ec876f40fe57d7ce18becf2e51394ecc0f654fd883d5f206"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202501010000 TO 202501312359]",
+      "category": "cs.CV",
+      "month": "2025-01",
+      "api_total": 2052,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 40,
+      "missing_id": 0,
+      "other_primary": 9,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-01_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202501010000+TO+202501312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T17:52:05+00:00",
+          "sha256": "7422d70a76739aa534dca2b14bd5e2ce09cf2b125a8cbf03c94e6bce0a7ab0b2"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202502010000 TO 202502282359]",
+      "category": "cs.CV",
+      "month": "2025-02",
+      "api_total": 2232,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 45,
+      "missing_id": 0,
+      "other_primary": 14,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-02_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202502010000+TO+202502282359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:09+00:00",
+          "sha256": "705bc4d92193b0d5baad36fa8a3331e23b0c9c07140edb60329fda93b7ad0d20"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202503010000 TO 202503312359]",
+      "category": "cs.CV",
+      "month": "2025-03",
+      "api_total": 3910,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 36,
+      "missing_id": 0,
+      "other_primary": 5,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-03_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202503010000+TO+202503312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:13+00:00",
+          "sha256": "d44a239ee6947d48641a7100851c25efa8419b9f90b5532411a8a0f5ec9e9f10"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202504010000 TO 202504302359]",
+      "category": "cs.CV",
+      "month": "2025-04",
+      "api_total": 2565,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 36,
+      "missing_id": 0,
+      "other_primary": 5,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-04_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202504010000+TO+202504302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:16+00:00",
+          "sha256": "c1a699818da503527c11a42dd258998e367fea9ad548c9875a18803f5ffb240a"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202505010000 TO 202505312359]",
+      "category": "cs.CV",
+      "month": "2025-05",
+      "api_total": 3290,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 39,
+      "missing_id": 0,
+      "other_primary": 8,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-05_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202505010000+TO+202505312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:21+00:00",
+          "sha256": "453fa0f09fedeb658267878cab6d46bdb7a596b8d4c9b3b0ddf9623f3685eaec"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202506010000 TO 202506302359]",
+      "category": "cs.CV",
+      "month": "2025-06",
+      "api_total": 3049,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 39,
+      "missing_id": 0,
+      "other_primary": 8,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-06_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202506010000+TO+202506302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:25+00:00",
+          "sha256": "febefa28c2cd98b9489d1509a4c30b584c969734e2bb3ad9ea27e30b83bd0ba0"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202507010000 TO 202507312359]",
+      "category": "cs.CV",
+      "month": "2025-07",
+      "api_total": 2864,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 39,
+      "missing_id": 0,
+      "other_primary": 8,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-07_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202507010000+TO+202507312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:29+00:00",
+          "sha256": "20e089854e0fcce889baa939415dd1961e79706ad6e2b55f98fcdf972c6e6833"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202508010000 TO 202508312359]",
+      "category": "cs.CV",
+      "month": "2025-08",
+      "api_total": 2994,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 42,
+      "missing_id": 0,
+      "other_primary": 11,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-08_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202508010000+TO+202508312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:32+00:00",
+          "sha256": "cdd1af3ec76e41912600a020c8f9b3daa4f7d11259c4266572dadbd1edcb5140"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202509010000 TO 202509302359]",
+      "category": "cs.CV",
+      "month": "2025-09",
+      "api_total": 2981,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 37,
+      "missing_id": 0,
+      "other_primary": 6,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-09_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202509010000+TO+202509302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:36+00:00",
+          "sha256": "8167b9a587c700b9e927dd91233a67a3376eae05ff8b280abf12aae463058058"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202510010000 TO 202510312359]",
+      "category": "cs.CV",
+      "month": "2025-10",
+      "api_total": 2887,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 41,
+      "missing_id": 0,
+      "other_primary": 10,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-10_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202510010000+TO+202510312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:40+00:00",
+          "sha256": "6007cfe6f7efc1c24eea905c14b832a748945d84842e983c7f00bad143f3864e"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202511010000 TO 202511302359]",
+      "category": "cs.CV",
+      "month": "2025-11",
+      "api_total": 3249,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 40,
+      "missing_id": 0,
+      "other_primary": 9,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-11_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202511010000+TO+202511302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:44+00:00",
+          "sha256": "84bbe104e4e0e63a62a380f1faea404d2e4fefc68f9cf47572e704a5c1056dfe"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.CV AND submittedDate:[202512010000 TO 202512312359]",
+      "category": "cs.CV",
+      "month": "2025-12",
+      "api_total": 2916,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 37,
+      "missing_id": 0,
+      "other_primary": 6,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.CV/2025-12_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+submittedDate%3A%5B202512010000+TO+202512312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:48+00:00",
+          "sha256": "1cb99eac3b7118abd053c55e9e9d1eda00e66e7de789c509a96d3c91e6f3f359"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202501010000 TO 202501312359]",
+      "category": "cs.RO",
+      "month": "2025-01",
+      "api_total": 498,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 46,
+      "missing_id": 0,
+      "other_primary": 15,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-01_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202501010000+TO+202501312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:52+00:00",
+          "sha256": "ef459cfe461a3f1dcef661e3c4a56142b021ed22c02a7be122769c7248f65139"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202502010000 TO 202502282359]",
+      "category": "cs.RO",
+      "month": "2025-02",
+      "api_total": 722,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 37,
+      "missing_id": 0,
+      "other_primary": 6,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-02_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202502010000+TO+202502282359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:55+00:00",
+          "sha256": "47def6c3822717bc5e7bee6484e9ccb7eb8d1f355586f6302763dc638cffc684"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202503010000 TO 202503312359]",
+      "category": "cs.RO",
+      "month": "2025-03",
+      "api_total": 1173,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 33,
+      "missing_id": 0,
+      "other_primary": 2,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-03_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202503010000+TO+202503312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:01:59+00:00",
+          "sha256": "74f1cb822ffb5b5b5afaa6911b4e4f2247b2683c7a8b6063c03aa9e8cf354806"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202504010000 TO 202504302359]",
+      "category": "cs.RO",
+      "month": "2025-04",
+      "api_total": 814,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 37,
+      "missing_id": 0,
+      "other_primary": 6,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-04_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202504010000+TO+202504302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:02+00:00",
+          "sha256": "54dafe2b0542298ab0ac6dddf83619b11afcf31176c72b0e27af4c8964f67f79"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202505010000 TO 202505312359]",
+      "category": "cs.RO",
+      "month": "2025-05",
+      "api_total": 1007,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 36,
+      "missing_id": 0,
+      "other_primary": 5,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-05_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202505010000+TO+202505312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:06+00:00",
+          "sha256": "c9a98384e4097bea015bb330c55b9c060b560e1559d46b7c4343f27db5cdfcaf"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202506010000 TO 202506302359]",
+      "category": "cs.RO",
+      "month": "2025-06",
+      "api_total": 873,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 43,
+      "missing_id": 0,
+      "other_primary": 12,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-06_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202506010000+TO+202506302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:10+00:00",
+          "sha256": "a0b1d345af9dd9b7054a6cd38f2aa835ef201d1bab18de5ccf7fd391f1130344"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202507010000 TO 202507312359]",
+      "category": "cs.RO",
+      "month": "2025-07",
+      "api_total": 802,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 42,
+      "missing_id": 0,
+      "other_primary": 11,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-07_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202507010000+TO+202507312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:13+00:00",
+          "sha256": "192d9e51041e6ff0a0c709464e693bad72409a7b9110164af72868bae5c8aeab"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202508010000 TO 202508312359]",
+      "category": "cs.RO",
+      "month": "2025-08",
+      "api_total": 785,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 46,
+      "missing_id": 0,
+      "other_primary": 15,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-08_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202508010000+TO+202508312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:17+00:00",
+          "sha256": "3b2535bd67710a63656e53d92863416004b27c725212c76a8c5f8d265c1e1851"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202509010000 TO 202509302359]",
+      "category": "cs.RO",
+      "month": "2025-09",
+      "api_total": 1180,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 46,
+      "missing_id": 0,
+      "other_primary": 15,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-09_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202509010000+TO+202509302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:21+00:00",
+          "sha256": "8f088e9dbe270409e270cd2ea34b20f438eb0998763ef9f0b1b124110c47aa97"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202510010000 TO 202510312359]",
+      "category": "cs.RO",
+      "month": "2025-10",
+      "api_total": 1031,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 37,
+      "missing_id": 0,
+      "other_primary": 6,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-10_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202510010000+TO+202510312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:24+00:00",
+          "sha256": "8064dd1038702e39ccd9f55797cce4d6997557939901a6bee0b371063fc40a7d"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202511010000 TO 202511302359]",
+      "category": "cs.RO",
+      "month": "2025-11",
+      "api_total": 854,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 39,
+      "missing_id": 0,
+      "other_primary": 8,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-11_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202511010000+TO+202511302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:28+00:00",
+          "sha256": "efc7c1b5e1d94e3b97090b55128cc0dc2ea5dae3bc48db4b629e42beba91a8ec"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:cs.RO AND submittedDate:[202512010000 TO 202512312359]",
+      "category": "cs.RO",
+      "month": "2025-12",
+      "api_total": 826,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 44,
+      "missing_id": 0,
+      "other_primary": 13,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/cs.RO/2025-12_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202512010000+TO+202512312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:32+00:00",
+          "sha256": "d549f334e076a5742d8c454a3f13cf94866e8e4e812e030c9e1da3622b60edfd"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202501010000 TO 202501312359]",
+      "category": "eess.IV",
+      "month": "2025-01",
+      "api_total": 370,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 50,
+      "missing_id": 0,
+      "other_primary": 19,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-01_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202501010000+TO+202501312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:36+00:00",
+          "sha256": "259da447cb05110a7c5523bdc696bfa31ad9f1513064f958a6924ecda59a1b67"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202502010000 TO 202502282359]",
+      "category": "eess.IV",
+      "month": "2025-02",
+      "api_total": 321,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 51,
+      "missing_id": 0,
+      "other_primary": 20,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-02_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202502010000+TO+202502282359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:39+00:00",
+          "sha256": "c738f61d1962423f1fa486e56bdf67fc1b29a20f524b9373abb42e99f3338eae"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202503010000 TO 202503312359]",
+      "category": "eess.IV",
+      "month": "2025-03",
+      "api_total": 496,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 51,
+      "missing_id": 0,
+      "other_primary": 20,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-03_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202503010000+TO+202503312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:43+00:00",
+          "sha256": "7e3dfb94fe21f2fc491552b93f7ea2ac887b09abc69747bec1349558749e419d"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202504010000 TO 202504302359]",
+      "category": "eess.IV",
+      "month": "2025-04",
+      "api_total": 290,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 52,
+      "missing_id": 0,
+      "other_primary": 21,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-04_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202504010000+TO+202504302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:47+00:00",
+          "sha256": "92b94a323cde60ff0f7b316b0af07495c5e14128fc5b7c82c16e05bd94bdd496"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202505010000 TO 202505312359]",
+      "category": "eess.IV",
+      "month": "2025-05",
+      "api_total": 455,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 43,
+      "missing_id": 0,
+      "other_primary": 12,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-05_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202505010000+TO+202505312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:50+00:00",
+          "sha256": "ea9664aee62ec274dbda0c3b457c57de4bc2676dd7f5c241edc4ccacc375825c"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202506010000 TO 202506302359]",
+      "category": "eess.IV",
+      "month": "2025-06",
+      "api_total": 394,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 43,
+      "missing_id": 0,
+      "other_primary": 12,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-06_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202506010000+TO+202506302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:54+00:00",
+          "sha256": "7a79bc9bcc69e234c92d42c04a5345ac3fdf99f464f789576576c01c1a8826f5"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202507010000 TO 202507312359]",
+      "category": "eess.IV",
+      "month": "2025-07",
+      "api_total": 405,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 46,
+      "missing_id": 0,
+      "other_primary": 15,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-07_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202507010000+TO+202507312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:02:58+00:00",
+          "sha256": "92d1c45d44bb2bf13c82d06e9af6a3752a4a20ea2a5afe84914fd0f3edee3c97"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202508010000 TO 202508312359]",
+      "category": "eess.IV",
+      "month": "2025-08",
+      "api_total": 378,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 43,
+      "missing_id": 0,
+      "other_primary": 12,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-08_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202508010000+TO+202508312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:03:02+00:00",
+          "sha256": "2f29db562f4185838f1793ee21082cee30ebf787dc9ce7952b62edc0859781ed"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202509010000 TO 202509302359]",
+      "category": "eess.IV",
+      "month": "2025-09",
+      "api_total": 258,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 40,
+      "missing_id": 0,
+      "other_primary": 9,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-09_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202509010000+TO+202509302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:03:05+00:00",
+          "sha256": "48df68b7e8f648dfb25b4cd18419571234e2dabdcb00a4fa007db589ca342e7e"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202510010000 TO 202510312359]",
+      "category": "eess.IV",
+      "month": "2025-10",
+      "api_total": 226,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 46,
+      "missing_id": 0,
+      "other_primary": 15,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-10_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202510010000+TO+202510312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:03:09+00:00",
+          "sha256": "88bd983cafaa199b1e5c6ed7f121d6d7b4a7f65ded905d5a5f394f964ff5614c"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202511010000 TO 202511302359]",
+      "category": "eess.IV",
+      "month": "2025-11",
+      "api_total": 239,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 51,
+      "missing_id": 0,
+      "other_primary": 20,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-11_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202511010000+TO+202511302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:03:13+00:00",
+          "sha256": "0333b9bf958a7211694b7ec0521a8c1357902aafc38f825c5dd60eca90948c99"
+        }
+      ]
+    },
+    {
+      "search_query": "cat:eess.IV AND submittedDate:[202512010000 TO 202512312359]",
+      "category": "eess.IV",
+      "month": "2025-12",
+      "api_total": 187,
+      "pages": 1,
+      "fetched": 100,
+      "examined": 53,
+      "missing_id": 0,
+      "other_primary": 22,
+      "outside_month": 0,
+      "missing_title": 0,
+      "missing_abstract": 0,
+      "duplicate": 0,
+      "accepted": 31,
+      "shortfall": 0,
+      "requests": [
+        {
+          "file": "data/raw/eess.IV/2025-12_start00000.xml",
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV+AND+submittedDate%3A%5B202512010000+TO+202512312359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+          "retrieved_at": "2026-12-25T18:03:17+00:00",
+          "sha256": "2ec6ff907ce673c07bd895ae3b3af58eced6e9dd6324b3b98de781a8594f06d4"
+        }
+      ]
+    }
+  ]
+}

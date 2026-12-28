@@ -1,0 +1,51 @@
+query_id,group,query,length_1,length_2
+1,fixed,medical AND image,145,567
+2,fixed,deep AND learning,281,774
+3,fixed,robot AND vision,277,240
+4,fixed,medical AND underwater,145,8
+5,fixed,underwater AND ECG,8,3
+6,long + long,first AND available,306,306
+7,long + long,efficient AND code,487,309
+8,long + long,using AND computational,755,387
+9,long + long,generation AND real,454,469
+10,long + long,integrates AND achieves,390,662
+11,long + long,time AND github,392,306
+12,long + long,structure AND specific,304,344
+13,long + long,based AND between,802,364
+14,long + long,tasks AND existing,579,461
+15,long + long,leveraging AND data,333,577
+16,medium + medium,face AND essential,109,123
+17,medium + medium,precise AND highlight,168,166
+18,medium + medium,test AND selection,160,154
+19,medium + medium,guided AND conventional,200,100
+20,medium + medium,typically AND human,107,187
+21,medium + medium,control AND operator,252,170
+22,medium + medium,context AND under,140,261
+23,medium + medium,number AND remains,101,286
+24,medium + medium,when AND incorporating,207,198
+25,medium + medium,pose AND unified,139,124
+26,short + short,proximal AND would,13,17
+27,short + short,persistent AND budget,22,14
+28,short + short,plane AND evidence,20,19
+29,short + short,cnns AND protocols,29,24
+30,short + short,regarding AND paving,16,22
+31,short + short,check AND worldwide,11,15
+32,short + short,nuanced AND shortcomings,10,10
+33,short + short,highest AND grasping,25,28
+34,short + short,carrying AND interpolation,18,20
+35,short + short,act AND manifold,23,11
+36,uneven,adequately AND datasets,10,621
+37,uneven,robust AND fall,380,23
+38,uneven,black AND https,26,318
+39,uneven,world AND altering,353,12
+40,uneven,drift AND through,18,392
+41,uneven,performance AND intersection,827,17
+42,uneven,convex AND more,17,318
+43,uneven,large AND granularity,360,12
+44,uneven,aspects AND network,24,395
+45,uneven,applications AND slam,347,17
+46,uneven,stream AND system,26,348
+47,uneven,dynamic AND quadruped,315,15
+48,uneven,grid AND complex,19,335
+49,uneven,significant AND fold,486,19
+50,uneven,semi AND experiments,26,525

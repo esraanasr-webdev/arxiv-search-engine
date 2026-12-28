@@ -1,0 +1,4 @@
+comparison,p1_medic,p2_robot,action,output
+1,1,2,advance P1,
+2,3,2,advance P2,
+3,3,3,output and advance both,3

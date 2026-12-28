@@ -1,0 +1,9 @@
+doc_id,arxiv_version_id,phrase_match,phrase_start,side_words,effect_words
+1,2501.00684v1,yes,abstract 116,abstract side(116),abstract effects(117)
+48,2501.00882v2,no,,abstract side(161),abstract effective(119) effectiveness(221)
+119,2501.03021v2,no,,title side(9); abstract side(81) side(114) side(141) side(170),abstract effectively(110) effectiveness(121)
+311,2503.00441v1,no,,abstract side(256),abstract effective(109)
+621,2506.15714v1,no,,title sided(2); abstract sided(6),abstract effective(76)
+930,2508.00410v3,no,,abstract side(123) side(145),abstract effective(8)
+1252,2511.00370v1,no,,abstract side(105),abstract effectiveness(148) effective(179)
+1313,2511.00655v3,no,,abstract side(87),abstract effectively(126)
