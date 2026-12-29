@@ -15,11 +15,11 @@ phrase matching are implemented in this project, not taken from a ready-made
 search engine.
 
 > **Status:** Boolean and phrase search and both required evaluations are complete.
-> The optional Semantic mode works. Its evaluation is waiting for relevance labels.
-> Text in **[BRACKETS]** is still to be filled in.
+> The optional Semantic mode and its separate evaluation are also complete.
 
-**Students:** Esraa Nasr Elsayed **[STUDENT ID]**, Sama Ahmed **[STUDENT ID]**<br>
-**Instructor:** Dr. Ahmed Elshaer
+**Students:** Esraa Nasr, Sama Ahmed<br>
+**Instructor:** Assoc. Prof. Ahmed Mohamed Mansour El-Shaer.
+
 
 ## Contents
 
@@ -100,7 +100,6 @@ accept connections from this computer only.
 | `index/` | Saved indexes, created by the build commands |
 | `results/`, `figures/` | CSV results and figures |
 | `tests/` | Automated tests |
-| `report/`, `presentation/` | Technical report and slides |
 
 ## Dataset
 
@@ -224,7 +223,7 @@ and 2 for an invalid query or option.
 
 **Web page**
 
-![Web page showing one phrase result](presentation/web_interface.png)
+![Web page showing the abstract of document 1 with side-effects highlighted](figures/web_interface.png)
 
 **Required test cases.** The terminal and web page return the same totals, document
 IDs and titles.
@@ -311,6 +310,7 @@ with `experiments/build_pool.py`. Both results are already saved.
 | `efficiency_runs.csv`, `link_build.csv` | Times from each process, and the cost of building skip links |
 | `judgments.csv`, `pool_sources.csv` | Relevance labels, and how each paper was found |
 | `effectiveness.csv`, `phrase_examples.csv` | Scores, and every phrase result with its label |
+| `semantic/` | The separate bonus comparison: first 10 results, new labels and scores |
 | `pointer_trace.csv`, `skip_trace.csv`, `phrase_check.csv` | Worked examples used in the report |
 
 ## Results and limitations
@@ -478,12 +478,61 @@ prove that a paper is relevant.
 `experiments/semantic_config.json` before the model was downloaded.
 
 ```bash
-.venv/bin/python experiments/semantic_pool.py     # top 10 of each mode, and papers to judge
-.venv/bin/python experiments/semantic_score.py    # scores, once every paper has a label
+.venv/bin/python experiments/semantic_score.py    # checks the labels, then prints the scores
 ```
 
-The files are in `results/semantic/`. The Stage 9 files are only read. Scores:
-**[WAITING FOR RELEVANCE LABELS]**.
+The first 10 results and the new papers to judge were saved by `experiments/semantic_pool.py`,
+which stops if a judging sheet already exists. The files are in `results/semantic/`.
+
+This comparison is separate from the Stage 9 evaluation above, whose files are only read. All three
+modes use one expanded pool of 179 judgments: the 153 from Stage 9 and 26 new ones (11 relevant,
+15 not relevant). One of the students made the final decision on every new label before any score
+was calculated.
+
+**Boolean and Phrase results are not ranked.** Their first 10 are the papers with the lowest
+document IDs, not the best matches. Precision@10 always divides by 10, even when fewer papers were
+returned. Recall@10 is within the judged pool.
+
+| Need | Mode | In first 10 | Relevant found | Relevant in pool | P@10 | R@10 (pool) | F1@10 |
+|---|---|---|---|---|---|---|---|
+| 1. Tumor or lesion segmentation | Boolean | 10 | 8 | 25 | 0.80 | 0.32 | 0.46 |
+|  | Phrase | 4 | 4 | 25 | 0.40 | 0.16 | 0.23 |
+|  | Semantic | 10 | 9 | 25 | 0.90 | 0.36 | 0.51 |
+| 2. Hallucinations in language models | Boolean | 6 | 4 | 10 | 0.40 | 0.40 | 0.40 |
+|  | Phrase | 1 | 1 | 10 | 0.10 | 0.10 | 0.10 |
+|  | Semantic | 10 | 7 | 10 | 0.70 | 0.70 | 0.70 |
+| 3. Privacy in federated learning | Boolean | 10 | 1 | 3 | 0.10 | 0.33 | 0.15 |
+|  | Phrase | 10 | 0 | 3 | 0.00 | 0.00 | 0.00 |
+|  | Semantic | 10 | 2 | 3 | 0.20 | 0.67 | 0.31 |
+| 4. Robots learning manipulation from demonstrations | Boolean | 10 | 8 | 20 | 0.80 | 0.40 | 0.53 |
+|  | Phrase | 10 | 4 | 20 | 0.40 | 0.20 | 0.27 |
+|  | Semantic | 10 | 8 | 20 | 0.80 | 0.40 | 0.53 |
+| 5. Retrieval-augmented generation | Boolean | 5 | 2 | 3 | 0.20 | 0.67 | 0.31 |
+|  | Phrase | 2 | 1 | 3 | 0.10 | 0.33 | 0.15 |
+|  | Semantic | 10 | 0 | 3 | 0.00 | 0.00 | 0.00 |
+| **Mean of 5 needs** | **Boolean** | | | | **0.46** | **0.42** | **0.37** |
+|  | **Phrase** | | | | **0.20** | **0.16** | **0.15** |
+|  | **Semantic** | | | | **0.52** | **0.43** | **0.41** |
+
+**Worked example, need 1, Semantic:** 9 of the first 10 papers were relevant, and the pool has 25.
+
+```text
+Precision@10 = 9/10 = 0.90
+Recall@10    = 9/25 = 0.36
+F1@10        = 2 × 9 / (10 + 25) = 18/35 = 0.51
+```
+
+**Finding:** Semantic search had the highest mean precision and F1. Its mean recall was almost the
+same as that of Boolean search (0.425 and 0.424). For need 5, none of its first 10 papers was
+relevant. Document-ID order puts Boolean and Phrase at a disadvantage, and five needs are too few
+to say that one mode is better in general. These scores cannot be compared directly with Stage 9,
+because the cutoff, the precision denominator and the pool are different.
+
+**Example:** `AI methods for detecting diseases from images` ranks paper 367 first, *Diagnosis of
+Patients with Viral, Bacterial, and Non-Pneumonia Based on Chest X-Ray Images Using Convolutional
+Neural Networks*, with a cosine similarity of 0.490. The paper has no form of "AI" or "detect", so
+a Boolean AND of the five main query words misses it. This query is not one of the five needs, so
+the result has no relevance judgment: a similarity score orders the papers, it does not judge them.
 
 ## Deployment on Vercel
 

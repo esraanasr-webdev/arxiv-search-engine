@@ -1,0 +1,51 @@
+need_id,rank,cosine,doc_id,title,relevant,found_by_full_boolean_or_phrase
+1,1,0.593754,837,DMCIE: Diffusion Model with Concatenation of Inputs and Errors to Improve the Accuracy of the Segmentation of Brain Tumors in MRI Images,1,0
+1,2,0.583912,236,UD-Mamba: A pixel-level uncertainty-driven Mamba model for medical image segmentation,1,1
+1,3,0.566100,1345,Optimizing the nnU-Net model for brain tumor (Glioma) segmentation Using a BraTS Sub-Saharan Africa (SSA) dataset,1,1
+1,4,0.564683,1141,Domain-Specialized Interactive Segmentation Framework for Meningioma Radiotherapy Planning,1,1
+1,5,0.544726,349,LesionDiffusion: Towards Text-controlled General Lesion Synthesis,1,1
+1,6,0.535594,181,Segment Anything for Histopathology,0,0
+1,7,0.529661,1168,A Fast and Precise Method for Searching Rectangular Tumor Regions in Brain MR Images,1,0
+1,8,0.523029,539,Automated segmentation of pediatric neuroblastoma on multi-modal MRI: Results of the SPPIN challenge at MICCAI 2023,1,1
+1,9,0.520158,205,Registration-Enhanced Segmentation Method for Prostate Cancer in Ultrasound Images,1,1
+1,10,0.519659,955,ReCoSeg++:Extended Residual-Guided Cross-Modal Diffusion for Brain Tumor Segmentation,1,0
+2,1,0.628959,310,HalCECE: A Framework for Explainable Hallucination Detection through Conceptual Counterfactuals in Image Captioning,1,1
+2,2,0.568994,254,Reducing Large Language Model Safety Risks in Women's Health using Semantic Entropy,1,1
+2,3,0.562508,40,IllusionBench+: A Large-scale and Comprehensive Benchmark for Visual Illusion Understanding in Vision-Language Models,1,0
+2,4,0.535511,282,Octopus: Alleviating Hallucination via Dynamic Contrastive Decoding,1,0
+2,5,0.447479,1303,Diagnosing Hallucination Risk in AI Surgical Decision-Support: A Sequential Framework for Sequential Validation,1,0
+2,6,0.445696,1131,Microsaccade-Inspired Probing: Positional Encoding Perturbations Reveal LLM Misbehaviours,1,0
+2,7,0.433703,354,Tackling Hallucination from Conditional Models for Medical Image Reconstruction with DynamicDPS,0,0
+2,8,0.417100,231,Assessing the use of Diffusion models for motion artifact correction in brain MRI,0,0
+2,9,0.400741,1144,Automated Structured Radiology Report Generation with Rich Clinical Context,1,0
+2,10,0.383914,128,Mordal: Automated Pretrained Model Selection for Vision Language Models,0,0
+3,1,0.636092,163,PM-MOE: Mixture of Experts on Private Model Parameters for Personalized Federated Learning,0,1
+3,2,0.614542,289,Conditioning on Local Statistics for Scalable Heterogeneous Federated Learning,0,1
+3,3,0.597022,302,Asynchronous Personalized Federated Learning through Global Memorization,0,1
+3,4,0.588211,669,Addressing the Collaboration Dilemma in Low-Data Federated Learning via Transient Sparsity,0,1
+3,5,0.559323,882,Towards Heterogeneity-Aware and Energy-Efficient Topology Optimization for Decentralized Federated Learning in Edge Environment,0,1
+3,6,0.552513,744,Gradient Inversion Attacks on Parameter-Efficient Fine-Tuning,1,1
+3,7,0.538149,269,FLStore: Efficient Federated Learning Storage for non-training workloads,0,1
+3,8,0.526592,404,Forward Learning with Differential Privacy,0,0
+3,9,0.489122,1062,FediLoRA: Practical Federated Fine-Tuning of Foundation Models Under Missing-Modality Constraints,0,1
+3,10,0.468001,884,Privacy-Preserving Driver Drowsiness Detection with Spatial Self-Attention and Federated Learning,1,1
+4,1,0.641044,839,Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations,1,1
+4,2,0.629377,957,Learning Pivoting Manipulation with Force and Vision Feedback Using Optimization-based Demonstrations,1,0
+4,3,0.620385,980,CLASS: Contrastive Learning via Action Sequence Supervision for Robot Manipulation,1,0
+4,4,0.578072,1163,Traj2Action: A Co-Denoising Framework for Trajectory-Guided Human-to-Robot Skill Transfer,1,0
+4,5,0.572244,1455,Learning Dexterous Manipulation Skills from Imperfect Simulations,1,0
+4,6,0.569587,1196,State Transition Attention for Temporally-Aware Policy Learning in Robotic Manipulation,1,1
+4,7,0.567159,590,Robotic Visual Instruction,0,0
+4,8,0.566513,709,WoMAP: World Models For Embodied Open-Vocabulary Object Localization,0,1
+4,9,0.558456,718,Feel the Force: Contact-Driven Learning from Humans,1,0
+4,10,0.551186,1444,GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation,1,0
+5,1,0.509534,621,"Adaptive Two Sided Laplace Transforms: A Learnable, Interpretable, and Scalable Replacement for Self-Attention",0,0
+5,2,0.489718,128,Mordal: Automated Pretrained Model Selection for Vision Language Models,0,0
+5,3,0.478382,304,CL-MoE: Enhancing Multimodal Large Language Model with Dual Momentum Mixture-of-Experts for Continual Visual Question Answering,0,0
+5,4,0.478156,56,Aligning LLMs with Domain Invariant Reward Models,0,0
+5,5,0.457023,1287,Reasoning Planning for Language Models,0,0
+5,6,0.454742,930,Co-rewarding: Stable Self-supervised RL for Eliciting Reasoning in Large Language Models,0,0
+5,7,0.449499,941,Small sample-based adaptive text classification through iterative and contrastive description refinement,0,0
+5,8,0.443595,1127,Train on Validation (ToV): Fast data selection with applications to fine-tuning,0,0
+5,9,0.442473,1398,TRivia: Self-supervised Fine-tuning of Vision-Language Models for Table Recognition,0,0
+5,10,0.439410,1037,POINTS-Reader: Distillation-Free Adaptation of Vision-Language Models for Document Conversion,0,0
