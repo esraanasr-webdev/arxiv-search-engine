@@ -5,14 +5,38 @@
       "root": "web/",
       "framework": "nextjs",
       "bindings": [
-        { "type": "service", "service": "api", "format": "url", "env": "SEARCH_API_URL" }
+        {
+          "type": "service",
+          "service": "api",
+          "format": "url",
+          "env": "SEARCH_API_URL"
+        },
+        {
+          "type": "service",
+          "service": "semantic",
+          "format": "url",
+          "env": "SEMANTIC_API_URL"
+        }
       ]
     },
     "api": {
       "root": ".",
       "framework": "flask",
       "entrypoint": "app:app"
+    },
+    "semantic": {
+      "root": "semantic_service/",
+      "framework": "flask",
+      "entrypoint": "app:app",
+      "buildCommand": "python build.py"
     }
   },
-  "rewrites": [{ "source": "/(.*)", "destination": { "service": "web" } }]
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "web"
+      }
+    }
+  ]
 }

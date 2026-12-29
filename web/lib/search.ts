@@ -42,7 +42,7 @@ export type PaperDetails = {
   arxiv_url: string;
 };
 
-export type ErrorKind = "invalid" | "setup" | "unavailable" | "offline";
+export type ErrorKind = "invalid" | "setup" | "unavailable" | "semantic" | "offline";
 
 export class SearchError extends Error {
   constructor(
@@ -85,6 +85,6 @@ async function ask<Answer>(address: string, signal: AbortSignal): Promise<Answer
     throw new SearchError("offline", "The search engine is not running.");
   }
   if (response.ok) return body as Answer;
-  const kinds: Record<number, ErrorKind> = { 400: "invalid", 501: "unavailable" };
+  const kinds: Record<number, ErrorKind> = { 400: "invalid", 501: "unavailable", 502: "semantic" };
   throw new SearchError(kinds[response.status] ?? "setup", body.error);
 }

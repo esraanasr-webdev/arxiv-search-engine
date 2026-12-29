@@ -32,7 +32,8 @@ class SetupError(Exception):
 class Engine:
     """Load the corpus and indexes once, and only when they are needed."""
 
-    def __init__(self):
+    def __init__(self, load_semantic_model=None):
+        self.load_semantic_model = load_semantic_model
         try:
             documents, self.fingerprint = load_frozen_corpus()
         except (OSError, ValueError) as error:
@@ -45,7 +46,7 @@ class Engine:
         """Load the model and vectors the first time Semantic mode is used."""
         if self.semantic_index is None:
             try:
-                self.semantic_index = SemanticIndex(self.fingerprint)
+                self.semantic_index = SemanticIndex(self.fingerprint, self.load_semantic_model)
             except SemanticError as error:
                 raise SetupError(str(error)) from error
         return self.semantic_index

@@ -2,3 +2,9 @@
 .env*
 /presentation/
 /report/
+# Made by semantic_service/build.py
+/semantic_service/src/
+/semantic_service/data/
+/semantic_service/index/
+/semantic_service/model/
+.venv-onnx

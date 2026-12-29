@@ -1,4 +1,3 @@
-import { ON_VERCEL } from "@/lib/deployment";
 import type { Mode } from "@/lib/search";
 
 const HINTS: Record<Mode, string> = {
@@ -29,12 +28,13 @@ type Props = {
   mode: Mode;
   query: string;
   loading: boolean;
+  semantic: boolean; // whether Semantic mode can be used here
   onMode: (mode: Mode) => void;
   onQuery: (query: string) => void;
   onSearch: (mode: Mode, query: string) => void;
 };
 
-export function SearchForm({ mode, query, loading, onMode, onQuery, onSearch }: Props) {
+export function SearchForm({ mode, query, loading, semantic, onMode, onQuery, onSearch }: Props) {
   return (
     <>
       <form
@@ -56,7 +56,7 @@ export function SearchForm({ mode, query, loading, onMode, onQuery, onSearch }: 
                 name="mode"
                 value={option}
                 checked={mode === option}
-                disabled={ON_VERCEL && option === "semantic"}
+                disabled={!semantic && option === "semantic"}
                 onChange={() => onMode(option)}
                 className="sr-only"
               />
@@ -86,14 +86,14 @@ export function SearchForm({ mode, query, loading, onMode, onQuery, onSearch }: 
       <p id="hint" className="mt-3 text-sm text-white/85">
         {HINTS[mode]}
       </p>
-      {ON_VERCEL && (
+      {!semantic && (
         <p className="mt-1 text-sm text-white/85">
           Semantic mode is not available on this website. It works in a local copy of the project.
         </p>
       )}
       <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
         <span className="text-white/85">Try:</span>
-        {EXAMPLES.filter((example) => !(ON_VERCEL && example.mode === "semantic")).map((example) => (
+        {EXAMPLES.filter((example) => semantic || example.mode !== "semantic").map((example) => (
           <button
             key={example.query}
             type="button"

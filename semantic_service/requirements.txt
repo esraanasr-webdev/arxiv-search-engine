@@ -1,0 +1,7 @@
+# The Semantic service of the public website. It uses ONNX Runtime instead of PyTorch.
+nltk==3.8.1
+flask==2.2.2
+werkzeug==2.2.3
+numpy==2.4.6
+onnxruntime==1.32.0
+tokenizers==0.23.3

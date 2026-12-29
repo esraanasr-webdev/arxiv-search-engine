@@ -160,7 +160,8 @@ def rank(scores, doc_ids):
 class SemanticIndex:
     """The saved vectors and the model, loaded once."""
 
-    def __init__(self, fingerprint):
+    def __init__(self, fingerprint, load=None):
+        """load() returns the model. The public website uses its own (onnx_model.py)."""
         if not (VECTORS_FILE.exists() and DETAILS_FILE.exists()):
             raise SemanticError(f"The semantic index is missing. Build it with: {BUILD}")
         details = json.loads(DETAILS_FILE.read_text(encoding="utf-8"))
@@ -170,7 +171,7 @@ class SemanticIndex:
                         details["revision"], details["vectors_sha256"]):
             raise SemanticError("The semantic index does not match the corpus or model. "
                                 f"Rebuild it with: {BUILD}")
-        self.model = load_model()
+        self.model = (load or load_model)()
         import numpy
         self.vectors = numpy.load(VECTORS_FILE)
         self.doc_ids = details["doc_ids"]

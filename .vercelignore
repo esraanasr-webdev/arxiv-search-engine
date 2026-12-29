@@ -1,7 +1,8 @@
-# Not needed by the deployed search. The corpus and the two word indexes are kept.
+# Not needed by the deployed search. The corpus and the indexes are kept.
 .git
 .github
 .venv
+.venv-onnx
 __pycache__
 node_modules
 .next
@@ -18,5 +19,3 @@ node_modules
 /scripts
 /tests
 /requirements-semantic.txt
-/index/semantic_embeddings.npy
-/index/semantic_index.json

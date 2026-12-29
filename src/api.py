@@ -28,7 +28,7 @@ def read_limit(text):
     return int(text)
 
 
-def create_app():
+def create_app(load_semantic_model=None):
     app = Flask(__name__)
     app.json.sort_keys = False
     app.json.ensure_ascii = False
@@ -36,7 +36,7 @@ def create_app():
 
     def engine():
         if "engine" not in loaded:
-            loaded["engine"] = Engine()
+            loaded["engine"] = Engine(load_semantic_model)
         return loaded["engine"]
 
     @app.get("/api/search")

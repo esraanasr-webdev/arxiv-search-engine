@@ -5,6 +5,7 @@ const HEADINGS = {
   invalid: "This query is not valid",
   setup: "The search data is not ready",
   unavailable: "Semantic mode is not available on this website",
+  semantic: "Semantic search is not answering right now",
   offline: ON_VERCEL ? "The search engine did not answer" : "The search engine is not running",
 };
 

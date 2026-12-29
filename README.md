@@ -17,12 +17,16 @@ search engine.
 > **Status:** Boolean and phrase search and both required evaluations are complete.
 > The optional Semantic mode and its separate evaluation are also complete.
 
+**Public demo:** <https://arxiv-search-engine.vercel.app> offers Boolean, Phrase and Semantic
+search. Nothing needs to be installed. See [Demo](#demo).
+
 **Students:** Esraa Nasr, Sama Ahmed<br>
 **Instructor:** Assoc. Prof. Ahmed Mohamed Mansour El-Shaer.
 
 
 ## Contents
 
+- [Demo](#demo)
 - [Quick start](#quick-start)
 - [Project layout](#project-layout)
 - [Dataset](#dataset)
@@ -31,8 +35,22 @@ search engine.
 - [Reproducing the results](#reproducing-the-results)
 - [Results and limitations](#results-and-limitations)
 - [Semantic search (optional bonus)](#semantic-search-optional-bonus)
+- [Deployment on Vercel](#deployment-on-vercel)
 - [Tests](#tests)
 - [Acknowledgements](#acknowledgements)
+
+## Demo
+
+Open <https://arxiv-search-engine.vercel.app>, choose a mode, type the query and press **Search**.
+
+| Mode | Query | What to expect |
+|---|---|---|
+| Boolean | `medical AND image` | 127 papers |
+| Phrase | `side effects` | Only document 1. Click its title to see the full abstract with "side-effects" highlighted |
+| Semantic | `AI methods for detecting diseases from images` | Document 367 first, cosine similarity 0.4900 |
+
+These results were checked on the public website on 29 December 2026. The first Semantic search after
+a quiet period can take several seconds, because the model is loaded then.
 
 ## Quick start
 
@@ -93,6 +111,8 @@ accept connections from this computer only.
 | `src/highlight.py` | Marks the matching words in the original title and abstract |
 | `src/search_service.py` | Search code shared by the terminal and the web page |
 | `src/semantic_search.py` | Optional Semantic mode |
+| `src/onnx_model.py` | The Semantic model as used by the public website |
+| `semantic_service/`, `app.py`, `vercel.json` | Deployment of the public website |
 | `src/cli.py`, `src/api.py` | Command line, and HTTP API for the web page |
 | `web/` | Web page (Next.js). It displays results only |
 | `experiments/` | Efficiency and relevance experiments |
@@ -530,28 +550,44 @@ because the cutoff, the precision denominator and the pool are different.
 
 **Example:** `AI methods for detecting diseases from images` ranks paper 367 first, *Diagnosis of
 Patients with Viral, Bacterial, and Non-Pneumonia Based on Chest X-Ray Images Using Convolutional
-Neural Networks*, with a cosine similarity of 0.490. The paper has no form of "AI" or "detect", so
+Neural Networks*, with a cosine similarity of 0.4900. The paper has no form of "AI" or "detect", so
 a Boolean AND of the five main query words misses it. This query is not one of the five needs, so
 the result has no relevance judgment: a similarity score orders the papers, it does not judge them.
 
 ## Deployment on Vercel
 
-`vercel.json` describes two services in one Vercel project:
+`vercel.json` describes three services in one Vercel project:
 
 | Service | Files | Access |
 |---|---|---|
 | `web` | the Next.js page in `web/` | public |
-| `api` | `app.py`, which starts the Flask API in `src/` | private: only `web` can call it |
+| `api` | `app.py`, which starts the Flask API in `src/` for Boolean and Phrase search | private: only `web` can call it |
+| `semantic` | `semantic_service/`, which starts the same API for Semantic search | private: only `web` can call it |
 
 The browser calls `/api/search` on the same site. `web/app/api/search/route.ts` passes the
-search to the Python service. Vercel puts that service's address in `SEARCH_API_URL`. Without
-this variable, the page uses `http://127.0.0.1:5001`, so the local commands do not change.
+search to the right Python service. Vercel puts the addresses of the services in `SEARCH_API_URL`
+and `SEMANTIC_API_URL`. Without these variables, the page uses `http://127.0.0.1:5001` for all
+three modes, so the local commands do not change.
 
-The corpus and the two word indexes are packaged with the API, and nothing is downloaded when
-it runs. `.vercelignore` lists what is left out. `.python-version` selects Python 3.12.
+The corpus and the saved indexes are packaged with the services. `.vercelignore` lists what is
+left out. `.python-version` selects Python 3.12.
 
-**Semantic mode works only locally.** Its libraries need about 1.6 GB, more than Vercel's
-standard limit of 500 MB for a Python function. The deployed page says so.
+**Semantic mode uses two versions of the same model.** The local libraries need about 1.6 GB, more
+than Vercel's standard limit of 500 MB for a Python function. The website therefore uses the ONNX
+file that the authors of the model publish in the same revision.
+
+| | Local | Public website |
+|---|---|---|
+| Model file | PyTorch weights | the authors' ONNX export |
+| Runs with | PyTorch and Sentence Transformers | ONNX Runtime |
+| Model revision, tokenizer, frozen corpus and saved paper embeddings | the same | the same |
+
+`semantic_service/build.py` downloads the ONNX file and the tokenizer during the build and checks
+their SHA-256. On 29 December 2026 we compared 16 queries on the website with the local version.
+Every query gave the same first 10 papers in the same order, and the scores agreed to four decimal
+places. Other queries were not compared. The evaluation above used the local version.
+
+If the Semantic service does not answer, the page says so. Boolean and Phrase search still work.
 
 ## Tests
 
@@ -559,8 +595,17 @@ standard limit of 500 MB for a Python function. The deployed page says so.
 .venv/bin/python -m unittest discover -s tests
 ```
 
-All 149 tests should pass. They need the saved indexes, so build those first. Without the
-optional semantic libraries, the 5 tests that need the model are skipped.
+There are 153 tests. They need the saved indexes, so build those first. Without the optional
+semantic libraries, the 5 tests that need the local model are skipped. The 3 tests that need the
+website's version of the model are also skipped, unless its libraries are installed. To run them,
+use a separate environment:
+
+```bash
+python3 -m venv .venv-onnx
+.venv-onnx/bin/python -m pip install -r semantic_service/requirements.txt
+.venv-onnx/bin/python semantic_service/build.py    # downloads the model files, about 91 MB
+.venv-onnx/bin/python -m unittest discover -s tests -p "test_onnx_model.py"
+```
 
 ## Acknowledgements
 
@@ -571,5 +616,6 @@ optional semantic libraries, the 5 tests that need the model are skipped.
 - Matplotlib 3.10.9: the figures.
 - Sentence Transformers 6.3.0, PyTorch 2.16.0 and the model `all-MiniLM-L6-v2`: the
   embeddings for the optional Semantic mode.
+- ONNX Runtime 1.32.0 and Tokenizers 0.23.3: the Semantic mode of the public website.
 
 None of these libraries performs the indexing or retrieval of Boolean and Phrase search.
