@@ -16,6 +16,7 @@ import {
 export default function Page() {
   const [mode, setMode] = useState<Mode>("boolean");
   const [query, setQuery] = useState("");
+  const [searchedMode, setSearchedMode] = useState<Mode | null>(null); // mode of the latest search
   const [result, setResult] = useState<SearchResult | null>(null);
   const [error, setError] = useState<SearchError | null>(null);
   const [loading, setLoading] = useState(false);
@@ -25,6 +26,7 @@ export default function Page() {
     request.current?.abort(); // a newer search replaces an unfinished one
     const current = new AbortController();
     request.current = current;
+    setSearchedMode(nextMode);
     setLoading(true);
     setError(null);
     try {
@@ -58,6 +60,7 @@ export default function Page() {
     setError(null);
     if (nextQuery === null) {
       request.current?.abort();
+      setSearchedMode(null);
       setLoading(false);
     } else {
       const shown = Number(address.get("show"));
@@ -83,6 +86,10 @@ export default function Page() {
     void load(nextMode, nextQuery, PAGE_SIZE);
   }
 
+  // Choosing another tab does not search. Until the next search, the results of the
+  // other mode are hidden, so they never appear under the wrong tab.
+  const otherMode = searchedMode !== null && searchedMode !== mode;
+
   return (
     <>
       <header className="bg-navy">
@@ -92,7 +99,7 @@ export default function Page() {
           <SearchForm
             mode={mode}
             query={query}
-            loading={loading}
+            loading={loading && !otherMode}
             onMode={setMode}
             onQuery={setQuery}
             onSearch={startSearch}
@@ -100,20 +107,25 @@ export default function Page() {
         </div>
       </header>
       <main className="mx-auto max-w-4xl px-5 py-7">
-        {error && <StatusMessage error={error} />}
-        {loading && !result && (
+        {otherMode && (
+          <p role="status" className="text-muted">
+            Press Search to run this query in <span className="capitalize">{mode}</span> mode.
+          </p>
+        )}
+        {!otherMode && error && <StatusMessage error={error} />}
+        {!otherMode && loading && !result && (
           <p role="status" className="text-muted">
             Searching…
           </p>
         )}
-        {result && (
+        {!otherMode && result && (
           <ResultList
             result={result}
             loading={loading}
             onMore={() => load(result.mode, result.query, result.shown + PAGE_SIZE)}
           />
         )}
-        {!result && !error && !loading && (
+        {!otherMode && !result && !error && !loading && (
           <p className="text-muted">Type a query, or choose one of the examples above.</p>
         )}
       </main>
