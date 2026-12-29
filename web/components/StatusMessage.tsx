@@ -13,7 +13,7 @@ export function StatusMessage({ error }: { error: SearchError }) {
       <p className="mt-1 break-words">
         {error.kind === "offline" ? (
           <>
-            In the project folder, run <code>python3 src/api.py</code>, then search again.
+            In the project folder, run <code>python3 src/api.py</code>, then try again.
           </>
         ) : (
           error.message

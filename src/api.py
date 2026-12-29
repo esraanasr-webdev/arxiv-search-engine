@@ -6,17 +6,18 @@ Start it from the project folder:
 
 Then open, for example:
     http://127.0.0.1:5001/api/search?mode=phrase&q=deep+learning&limit=2
+    http://127.0.0.1:5001/api/papers/1?mode=phrase&q=side+effects
 
 It accepts connections from this computer only. The search itself is in
 search_service.py, which the command line uses too.
 
 Status codes: 200 = the query ran, even with no results; 400 = invalid query,
-mode or limit; 503 = a data file is missing or does not match the corpus.
+mode or limit; 404 = no paper has this document ID; 503 = a data file is missing or does not match the corpus.
 """
 
 from flask import Flask, jsonify, request
 
-from search_service import DEFAULT_LIMIT, Engine, SetupError, run_search
+from search_service import DEFAULT_LIMIT, Engine, SetupError, get_paper, run_search
 
 HOST, PORT = "127.0.0.1", 5001
 
@@ -43,6 +44,15 @@ def create_app():
         limit = read_limit(request.args.get("limit", str(DEFAULT_LIMIT)))
         return jsonify(run_search(engine(), request.args.get("mode", ""),
                                   request.args.get("q", ""), limit))
+
+    @app.get("/api/papers/<doc_id>")
+    def paper(doc_id):
+        number = int(doc_id) if doc_id.isascii() and doc_id.isdecimal() and len(doc_id) < 7 else 0
+        found = get_paper(engine(), number, request.args.get("mode", ""),
+                          request.args.get("q", ""))
+        if found is None:
+            return jsonify(error=f"There is no paper with document ID {doc_id[:20]}."), 404
+        return jsonify(found)
 
     @app.errorhandler(ValueError)
     def invalid(error):

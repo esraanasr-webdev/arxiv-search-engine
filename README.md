@@ -90,6 +90,7 @@ accept connections from this computer only.
 | `src/skip_pointers.py` | AND with skip pointers |
 | `src/positional_index.py` | Builds the index of word positions |
 | `src/phrase_query.py` | Exact phrase matching |
+| `src/highlight.py` | Marks the matching words in the original title and abstract |
 | `src/search_service.py` | Search code shared by the terminal and the web page |
 | `src/semantic_search.py` | Optional Semantic mode |
 | `src/cli.py`, `src/api.py` | Command line, and HTTP API for the web page |
@@ -238,7 +239,16 @@ IDs and titles.
 | Exact phrase | Phrase | `deep learning` | 201 |
 | No result | Boolean | `underwater AND ECG` | 0 |
 
-**API:** `GET /api/search?mode=phrase&q=side+effects&limit=10`
+**Paper details:** click a title to open the full title, the full abstract and a link to arXiv in a
+window above the results. Escape or **Close** returns to the same place. Each paper also has its own
+address, such as `/papers/1`.
+
+The matches are highlighted in the original text, using the engine's own rules: words with the same
+stem in Boolean mode (not the NOT words), and the whole phrase in Phrase mode, so `side effects`
+marks "side-effects". Semantic mode has no matching words to mark.
+
+**API:** `GET /api/papers/1?mode=phrase&q=side+effects` returns one paper, or 404 if the document
+ID is unknown. `GET /api/search?mode=phrase&q=side+effects&limit=10`
 
 ```json
 {
@@ -481,7 +491,7 @@ The files are in `results/semantic/`. The Stage 9 files are only read. Scores:
 .venv/bin/python -m unittest discover -s tests
 ```
 
-All 139 tests should pass. They need the saved indexes, so build those first. Without the
+All 149 tests should pass. They need the saved indexes, so build those first. Without the
 optional semantic libraries, the 5 tests that need the model are skipped.
 
 ## Acknowledgements

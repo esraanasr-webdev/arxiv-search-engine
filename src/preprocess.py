@@ -51,6 +51,16 @@ def surface_words(text):
     return _WORD.findall(text.lower())
 
 
+def word_spans(text):
+    """Return (word, start, end) for each surface word, so it can be found in the text.
+
+    This needs a text whose characters keep their places when it is normalized. A test
+    checks that this is true for every title and abstract in the corpus.
+    """
+    return [(m.group(), m.start(), m.end())
+            for m in _WORD.finditer(text.replace("\u2019", "'").lower())]
+
+
 # ------------------------------------------------------------ Boolean mode
 
 

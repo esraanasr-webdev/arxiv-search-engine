@@ -1,4 +1,7 @@
-import type { SearchResult, Snippet } from "@/lib/search";
+import { useRef, useState } from "react";
+import { Highlighted } from "@/components/Highlighted";
+import { PaperDialog } from "@/components/PaperDialog";
+import type { Paper, SearchResult, Snippet } from "@/lib/search";
 
 function SnippetLine({ snippet }: { snippet: Snippet }) {
   return (
@@ -22,6 +25,14 @@ type Props = { result: SearchResult; loading: boolean; onMore: () => void };
 export function ResultList({ result, loading, onMore }: Props) {
   const { total, shown } = result;
   const ranked = result.mode === "semantic";
+  const [open, setOpen] = useState<Paper | null>(null);
+  const clicked = useRef<HTMLButtonElement | null>(null);
+
+  function closePaper() {
+    setOpen(null);
+    clicked.current?.focus({ preventScroll: true });
+  }
+
   return (
     <section aria-label="Search results">
       <div role="status">
@@ -64,7 +75,17 @@ export function ResultList({ result, loading, onMore }: Props) {
               </span>
               <div className="min-w-0">
                 <h3 className="text-lg leading-snug font-bold break-words text-navy">
-                  {paper.title}
+                  <button
+                    type="button"
+                    aria-haspopup="dialog"
+                    onClick={(event) => {
+                      clicked.current = event.currentTarget;
+                      setOpen(paper);
+                    }}
+                    className="max-w-full cursor-pointer text-left underline decoration-line underline-offset-4 hover:decoration-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
+                  >
+                    <Highlighted parts={paper.title_parts} />
+                  </button>
                 </h3>
                 {paper.score !== undefined && (
                   <p className="mt-1 text-sm text-muted">
@@ -87,6 +108,11 @@ export function ResultList({ result, loading, onMore }: Props) {
         >
           {loading ? "Loading…" : "Show more"}
         </button>
+      )}
+
+      {/* The query and mode of these results, not of the form, which may have changed. */}
+      {open && (
+        <PaperDialog paper={open} mode={result.mode} query={result.query} onClose={closePaper} />
       )}
     </section>
   );

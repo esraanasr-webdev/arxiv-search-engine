@@ -7,6 +7,7 @@ and, for the optional Semantic mode, semantic_search.py.
 """
 
 from boolean_query import evaluate, parse, query_terms
+from highlight import highlighter
 from inverted_index import INDEX_FILE, load_frozen_corpus, load_index, lookup
 from phrase_query import search_phrase
 from positional_index import POSITIONAL_INDEX_FILE
@@ -137,7 +138,9 @@ def search_phrase_mode(engine, query):
 def run_semantic(engine, query, limit):
     """Rank every paper by cosine similarity. There is no matching condition."""
     ranked, notes = engine.semantic().search(query)
+    mark = highlighter("semantic", query)
     results = [{"doc_id": doc_id, "title": engine.documents[doc_id]["title"],
+                "title_parts": mark(engine.documents[doc_id]["title"]),
                 "snippet": None, "score": round(score, 4)}
                for doc_id, score in ranked[:limit]]
     return {"mode": "semantic", "query": query, "normalized": " ".join(query.split()),
@@ -166,6 +169,7 @@ def run_search(engine, mode, query, limit=DEFAULT_LIMIT):
     except RecursionError:
         raise ValueError("The query has too many nested parts.") from None
 
+    mark = highlighter(mode, query, terms)
     results = []
     for doc_id in doc_ids[:limit]:
         document = engine.documents[doc_id]
@@ -181,7 +185,30 @@ def run_search(engine, mode, query, limit=DEFAULT_LIMIT):
             snippet = {"field": field, "position": position,
                        **make_snippet(tokens[field], position, length)}
         results.append({"doc_id": doc_id, "title": document["title"],
+                        "title_parts": mark(document["title"]),
                         "snippet": snippet})
     return {"mode": mode, "query": query, "normalized": normalized,
             "total": len(doc_ids), "shown": len(results), "order": "doc_id",
             "notes": notes, "results": results}
+
+
+def get_paper(engine, doc_id, mode="", query=""):
+    """Return one paper with the matches of a search marked, or None if unknown.
+
+    A missing or invalid query gives plain text, because the paper can still be read.
+    """
+    document = engine.documents.get(doc_id)
+    if document is None:
+        return None
+    terms = set()
+    if mode == "boolean":
+        try:
+            terms = wanted_terms(parse(query))
+        except (ValueError, RecursionError):
+            pass
+    mark = highlighter(mode, query, terms)
+    return {"doc_id": doc_id, "title": document["title"], "abstract": document["abstract"],
+            "title_parts": mark(document["title"]),
+            "abstract_parts": mark(document["abstract"]),
+            "arxiv_id": document["arxiv_version_id"],
+            "arxiv_url": f"https://arxiv.org/abs/{document['arxiv_version_id']}"}

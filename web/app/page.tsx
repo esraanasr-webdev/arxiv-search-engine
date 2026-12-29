@@ -4,7 +4,14 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ResultList } from "@/components/ResultList";
 import { SearchForm } from "@/components/SearchForm";
 import { StatusMessage } from "@/components/StatusMessage";
-import { PAGE_SIZE, SearchError, search, type Mode, type SearchResult } from "@/lib/search";
+import {
+  PAGE_SIZE,
+  SearchError,
+  search,
+  searchAddress,
+  type Mode,
+  type SearchResult,
+} from "@/lib/search";
 
 export default function Page() {
   const [mode, setMode] = useState<Mode>("boolean");
@@ -22,7 +29,9 @@ export default function Page() {
     setError(null);
     try {
       const found = await search(nextMode, nextQuery, limit, current.signal);
-      if (!current.signal.aborted) setResult(found);
+      if (current.signal.aborted) return;
+      setResult(found);
+      window.history.replaceState(null, "", searchAddress(found.mode, found.query, found.shown));
     } catch (problem) {
       if (current.signal.aborted) return;
       setResult(null);
@@ -36,8 +45,8 @@ export default function Page() {
     }
   }, []);
 
-  // The address holds the query and mode, so a search can be reloaded or
-  // bookmarked, and the Back button works.
+  // The address holds the query, the mode and how many papers are shown, so a search
+  // can be reloaded or bookmarked, and the Back button works.
   const openAddress = useCallback(() => {
     const address = new URLSearchParams(window.location.search);
     const nextQuery = address.get("q");
@@ -51,7 +60,9 @@ export default function Page() {
       request.current?.abort();
       setLoading(false);
     } else {
-      void load(nextMode, nextQuery, PAGE_SIZE);
+      const shown = Number(address.get("show"));
+      const limit = Number.isInteger(shown) && shown > PAGE_SIZE ? Math.min(shown, 1488) : PAGE_SIZE;
+      void load(nextMode, nextQuery, limit);
     }
   }, [load]);
 
@@ -65,7 +76,7 @@ export default function Page() {
   }, [openAddress]);
 
   function startSearch(nextMode: Mode, nextQuery: string) {
-    window.history.pushState(null, "", `?${new URLSearchParams({ mode: nextMode, q: nextQuery })}`);
+    window.history.pushState(null, "", searchAddress(nextMode, nextQuery, PAGE_SIZE));
     setMode(nextMode);
     setQuery(nextQuery);
     setResult(null);
