@@ -1,14 +1,9 @@
 import type { NextConfig } from "next";
 
-// The browser talks only to Next.js. Requests to /api are forwarded to the
-// Python search engine (src/api.py).
+// Searches go through app/api/search/route.ts to the Python engine.
 const nextConfig: NextConfig = {
   turbopack: { root: __dirname },
-  async rewrites() {
-    return [
-      { source: "/api/:path*", destination: "http://127.0.0.1:5001/api/:path*" },
-    ];
-  },
+  env: { NEXT_PUBLIC_ON_VERCEL: process.env.VERCEL ? "1" : "0" },
 };
 
 export default nextConfig;

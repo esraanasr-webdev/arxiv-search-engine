@@ -485,6 +485,25 @@ prove that a paper is relevant.
 The files are in `results/semantic/`. The Stage 9 files are only read. Scores:
 **[WAITING FOR RELEVANCE LABELS]**.
 
+## Deployment on Vercel
+
+`vercel.json` describes two services in one Vercel project:
+
+| Service | Files | Access |
+|---|---|---|
+| `web` | the Next.js page in `web/` | public |
+| `api` | `app.py`, which starts the Flask API in `src/` | private: only `web` can call it |
+
+The browser calls `/api/search` on the same site. `web/app/api/search/route.ts` passes the
+search to the Python service. Vercel puts that service's address in `SEARCH_API_URL`. Without
+this variable, the page uses `http://127.0.0.1:5001`, so the local commands do not change.
+
+The corpus and the two word indexes are packaged with the API, and nothing is downloaded when
+it runs. `.vercelignore` lists what is left out. `.python-version` selects Python 3.12.
+
+**Semantic mode works only locally.** Its libraries need about 1.6 GB, more than Vercel's
+standard limit of 500 MB for a Python function. The deployed page says so.
+
 ## Tests
 
 ```bash

@@ -1,0 +1,22 @@
+# Not needed by the deployed search. The corpus and the two word indexes are kept.
+.git
+.github
+.venv
+__pycache__
+node_modules
+.next
+*.tsbuildinfo
+.env*
+/IR_Assignment_project.pdf
+/data/raw
+/data/sample
+/experiments
+/figures
+/presentation
+/report
+/results
+/scripts
+/tests
+/requirements-semantic.txt
+/index/semantic_embeddings.npy
+/index/semantic_index.json

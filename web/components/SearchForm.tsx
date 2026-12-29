@@ -1,3 +1,4 @@
+import { ON_VERCEL } from "@/lib/deployment";
 import type { Mode } from "@/lib/search";
 
 const HINTS: Record<Mode, string> = {
@@ -48,13 +49,14 @@ export function SearchForm({ mode, query, loading, onMode, onQuery, onSearch }: 
           {(["boolean", "phrase", "semantic"] as const).map((option) => (
             <label
               key={option}
-              className="flex flex-1 cursor-pointer items-center justify-center rounded px-4 py-2 font-bold text-white capitalize has-checked:bg-white has-checked:text-navy has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-gold"
+              className="flex flex-1 cursor-pointer items-center justify-center rounded px-4 py-2 font-bold text-white capitalize has-checked:bg-white has-checked:text-navy has-disabled:cursor-not-allowed has-disabled:opacity-60 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-gold"
             >
               <input
                 type="radio"
                 name="mode"
                 value={option}
                 checked={mode === option}
+                disabled={ON_VERCEL && option === "semantic"}
                 onChange={() => onMode(option)}
                 className="sr-only"
               />
@@ -84,9 +86,14 @@ export function SearchForm({ mode, query, loading, onMode, onQuery, onSearch }: 
       <p id="hint" className="mt-3 text-sm text-white/85">
         {HINTS[mode]}
       </p>
+      {ON_VERCEL && (
+        <p className="mt-1 text-sm text-white/85">
+          Semantic mode is not available on this website. It works in a local copy of the project.
+        </p>
+      )}
       <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
         <span className="text-white/85">Try:</span>
-        {EXAMPLES.map((example) => (
+        {EXAMPLES.filter((example) => !(ON_VERCEL && example.mode === "semantic")).map((example) => (
           <button
             key={example.query}
             type="button"
